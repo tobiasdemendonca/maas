@@ -149,8 +149,8 @@ flowchart TB
 - **MAAS region**: the MAAS snap deployed as a charm ([`maas-region`](https://charmhub.io/maas-region)). In region-only mode, rack controllers are outside the scope of this deployment; see [How to enroll rack controllers](https://github.com/canonical/charmed-maas-terraform-deployment/blob/main/docs/How-to%20guides/how_to_enroll_rack_controllers.md).
 - **PostgreSQL**: provides the database to the region units ([Charmed PostgreSQL](https://canonical-charmed-postgresql.readthedocs-hosted.com/16/)).
 - **HAProxy and Keepalived**: HAProxy ([`haproxy`](https://charmhub.io/haproxy)) load-balances the MAAS API across the region units. Keepalived ([`keepalived`](https://charmhub.io/keepalived)) is a subordinate charm that manages an optional virtual IP address.
-- **S3 integrators** (optional): connect the MAAS and PostgreSQL charms to S3 storage for backups ([`s3-integrator`](https://charmhub.io/s3-integrator)).
+- **S3 integrators**: connect the MAAS and PostgreSQL charms to S3 storage for backups ([`s3-integrator`](https://charmhub.io/s3-integrator)).
 
 ## Get started 
 
-To Get started deploying Charmed MAAS with Terraform and Terragrunt, refer to the examples provided in the [`charmed-maas-terraform-deployment` repository](https://github.com/canonical/charmed-maas-terraform-deployment/). You can find prerequisites, tutorials and how-to guides there.
+To get started deploying Charmed MAAS with Terraform and Terragrunt, refer to the examples provided in the [`charmed-maas-terraform-deployment` repository](https://github.com/canonical/charmed-maas-terraform-deployment/). You can find prerequisites, tutorials and how-to guides there.
